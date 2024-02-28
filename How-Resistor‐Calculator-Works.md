@@ -13,6 +13,10 @@
        * resistance in Ohm's
        * tolerance plus or minus
 #### Resistors Bands View:
+       * Displays the Bands selected 
+![Resistor-Calculator help diagram Bands](https://github.com/tjackson185/Resistor-Calculator/blob/main/image/3bands-182X68.png)
+
+
 
 ![Resistor-Calculator help diagram](https://github.com/tjackson185/Resistor-Calculator/blob/main/image/help_resistorChart.png)
 
