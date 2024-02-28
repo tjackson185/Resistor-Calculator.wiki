@@ -1,3 +1,6 @@
+#### [Home](../)
+***
+
 ##  Resistor-Calculator
 
 ### Below shows the different parts of application.
