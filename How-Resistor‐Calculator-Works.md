@@ -2,14 +2,17 @@
 
 ### Below shows the different parts of application.
 ![Resistor-Calculator help diagram](https://github.com/tjackson185/Resistor-Calculator/blob/main/image/help_fullscreen.png)
-#### Dropdown menu
+#### Dropdown Menu:
        Click on the resistors type needed.
        * 3 Band
        * 4 Band
        * 6 Band 
 ![Resistor-Calculator help diagram Menu](https://github.com/tjackson185/Resistor-Calculator/blob/main/image/menu.png)
-#### Resistor Value 
-       The resistance is given in Ohm's next the tolerance plus or minus and type
+#### Resistor Value: 
+       The resistance is given in Ohm's next the tolerance plus or minus.
+       * resistance in Ohm's
+       * tolerance plus or minus
+#### Resistors Bands View:
 
 ![Resistor-Calculator help diagram](https://github.com/tjackson185/Resistor-Calculator/blob/main/image/help_resistorChart.png)
 
