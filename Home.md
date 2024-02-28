@@ -1,0 +1,5 @@
+# Resistor-Calculator 
+
+### wiki!
+
+
