@@ -13,5 +13,5 @@
        If the user has a resistor they could click on the corresponding colors and get the resistance and tolerance.
        As well as constructing a circuit form a schematic and a resistance is needed this tool can help the user find
        the resistor by determining what the resistor looks like based on the color bands.  
-[/How-Resistor‐Calculator-Works](Resistor-Calculator)
+[How-Resistor‐Calculator-Works](Resistor-Calculator)
 Here is some information on how Resistor-Calculator works.   
