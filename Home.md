@@ -15,3 +15,6 @@
        the resistor by determining what the resistor looks like based on the color bands.  
 
 Here is some information on how [Resistor-Calculator](./How-Resistor‐Calculator-Works) works.   
+[Try Resistor-Calculator ](https://tjackson185.github.io/Resistor-Calculator/)
+
+Source code [Repository](../)
