@@ -1,4 +1,4 @@
-#### [Home](./Home)
+#### [<<-Resistor-Calculator Wiki](./Home)
 ***
 
 ##  Resistor-Calculator
@@ -34,7 +34,7 @@
 
 
 ***
-####                                                     [Back to Home](./Home)
+####                                                     [<<-Resistor-Calculator Wiki](./Home)
 ***
 
 
