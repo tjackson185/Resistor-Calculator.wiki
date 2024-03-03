@@ -18,3 +18,6 @@ Here is some information on how [Resistor-Calculator](./How-Resistor‐Calculato
 [Try Resistor-Calculator ](https://tjackson185.github.io/Resistor-Calculator/)
 
 Source code [Repository](../)
+
+****
+### Return to [Home Wiki](https://github.com/tjackson185/Home-Landing/wiki/Home-Wiki)
